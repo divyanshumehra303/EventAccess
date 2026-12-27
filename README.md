@@ -1,4 +1,5 @@
-# EventAccess – AI-Powered College Event Accessibility & Venue Checker
+# EventAccess 
+AI-Powered College Event Accessibility & Venue Checker
 
 ### 1. Introduction
 
